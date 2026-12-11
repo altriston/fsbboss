@@ -1,0 +1,9 @@
+{
+  "entity.fsbboss.artem_fsb_boss": "Artem FSB",
+  "item.fsbboss.summons": "Summons",
+  "item.fsbboss.fart_spray": "Fart Spray",
+  "itemGroup.fsbboss": "FSB Boss",
+  "message.fsbboss.peaceful": "The boss cannot be summoned on Peaceful difficulty.",
+  "message.fsbboss.dimension": "The boss can only be summoned in the Overworld.",
+  "message.fsbboss.no_space": "There is not enough space for the boss here."
+}

@@ -1,0 +1,9 @@
+{
+  "entity.fsbboss.artem_fsb_boss": "Артем ФСБ",
+  "item.fsbboss.summons": "Повестка",
+  "item.fsbboss.fart_spray": "Пердежный спрей",
+  "itemGroup.fsbboss": "ФСБ Босс",
+  "message.fsbboss.peaceful": "Нельзя призвать босса в мирном режиме.",
+  "message.fsbboss.dimension": "Босса можно призвать только в Верхнем мире.",
+  "message.fsbboss.no_space": "Здесь нет места для босса."
+}
